@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;  
+    color: white;
+} 
+/* calling the navbar  */ 
+#navbar{
+    height: 60px;
+    background-color: #0f1111;
+}
+button{
+  background-color:#f08804;
+}
+#logo{
+    color: #f08804;
+    font-size: 25px;
+    margin-left: 10px;
+}
+a{
+    margin-right: 170px;
+    text-decoration: none;
+}
+input{
+    color: #0f1111;
+    margin-left: 10px;
+}
